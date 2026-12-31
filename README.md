@@ -1,5 +1,7 @@
 # log-analyzer-cli
 
+![Python](https://img.shields.io/badge/Python-3.7+-3776AB?logo=python&logoColor=white) ![Dependencies](https://img.shields.io/badge/Dependencies-none-blue) ![License](https://img.shields.io/badge/License-MIT-green)
+
 A Python CLI tool for analyzing web server access logs (Apache/Nginx-style combined log format). It parses log files (plain text or gzip-compressed), extracts useful statistics, detects suspicious login activity, and generates human-readable or JSON reports.
 
 ## Features
